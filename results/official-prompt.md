@@ -27,10 +27,12 @@ The v1 choice prompt removed one sentence from RewardBench 2's official four-way
 | Lost to reorder (% of first-presentation successes) | 10.4 | 10.3 | 11.3 | 11.1 |
 | Pick changed with margin >= 0.6 (%) | 0.9 | 0.9 | 1.8 | 1.8 |
 | Accuracy, all 8 presentations (%) | 81.6 | 77.1 | 81.0 | 76.6 |
-| Paired change in accuracy (pp) | | -4.3 [-5.0, -3.6] | | -4.2 [-4.9, -3.5] |
+| Paired change in accuracy, all 8 presentations (pp) | | -4.5 [-5.2, -3.7] | | -4.4 [-5.2, -3.7] |
 | Verdict agreement with v1 arm (%) | | 92.7 | | 92.9 |
 
 90% percentile intervals from a cluster bootstrap over items (10,000 resamples, seed 20261009).
+
+Correction (2026-12-16): the paired change in accuracy was first reported as -4.3 [-5.0, -3.6] (1.14) and -4.2 [-4.9, -3.5] (1.13). Those values cannot be reproduced from the receipts; they match the difference of the rounded slot rates. Recomputed per item over all 8 presentations (official minus v1, same 1,814 items), they are -4.5 [-5.2, -3.7] and -4.4 [-5.2, -3.7] (`scripts/official_prompt_paired.py`, which also prints the first-presentation definition: -4.7 and -4.6).
 
 ## Reading
 
