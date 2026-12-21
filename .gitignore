@@ -6,3 +6,5 @@ data/upstream/
 # Local build output.
 /bin/
 /order-blind
+__pycache__/
+*.pyc
