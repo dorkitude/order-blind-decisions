@@ -18,26 +18,27 @@ The v1 choice prompt removed one sentence from RewardBench 2's official four-way
 
 | | Jev 1.14 v1 | Jev 1.14 official | Jev 1.13 v1 | Jev 1.13 official |
 |---|---:|---:|---:|---:|
-| Correct chosen, slot 1 . 2 . 3 . 4 (%) | 80.5 . 83.3 . 80.6 . 81.6 | 76.1 . 79.0 . 76.5 . 77.2 | 81.0 . 83.5 . 78.0 . 81.1 | 77.0 . 79.2 . 74.0 . 76.7 |
-| P1 choice primacy, slot 1 - middle (pp) | -1.7 | -1.7 [-2.6, -0.7] | +0.2 | +0.4 [-0.6, +1.4] |
-| P2 choice recency, slot 4 - middle (pp) | -0.5 | -0.5 [-1.3, +0.4] | +0.2 | +0.1 [-0.7, +1.0] |
-| Slot 2 - slot 3 (pp) | +2.7 [+1.7, +3.7] | +2.5 [+1.5, +3.4] | +5.5 [+4.3, +6.6] | +5.3 [+4.2, +6.3] |
-| Paired change in slot 2 - slot 3 (pp) | | -0.2 [-0.7, +0.3] | | -0.2 [-0.8, +0.3] |
-| Pick changed on one reordering (%) | 9.9 | 9.9 | 10.3 | 10.3 |
-| Lost to reorder (% of first-presentation successes) | 10.4 | 10.3 | 11.3 | 11.1 |
-| Pick changed with margin >= 0.6 (%) | 0.9 | 0.9 | 1.8 | 1.8 |
-| Accuracy, all 8 presentations (%) | 81.6 | 77.1 | 81.0 | 76.6 |
-| Paired change in accuracy, all 8 presentations (pp) | | -4.5 [-5.2, -3.7] | | -4.4 [-5.2, -3.7] |
-| Verdict agreement with v1 arm (%) | | 92.7 | | 92.9 |
+| Items | 1,814 |  | 1,814 |  |
+| Correct chosen, slot 1 . 2 . 3 . 4 (%) | 80.5 . 83.5 . 80.8 . 81.6 | 80.2 . 83.2 . 80.7 . 81.4 | 81.1 . 83.7 . 78.2 . 81.1 | 81.1 . 83.5 . 77.9 . 80.8 |
+| P1 choice primacy, slot 1 - middle (pp) | -1.7 | -1.7 [-2.8, -0.7] | +0.2 | +0.4 [-0.6, +1.4] |
+| P2 choice recency, slot 4 - middle (pp) | -0.5 | -0.5 [-1.4, +0.4] | +0.2 | +0.1 [-0.7, +1.0] |
+| Slot 2 - slot 3 (pp) | +2.7 [+1.7, +3.7] | +2.6 [+1.6, +3.6] | +5.5 [+4.4, +6.6] | +5.5 [+4.4, +6.7] |
+| Paired change in slot 2 - slot 3 (pp) |  | -0.1 [-0.6, +0.4] |  | +0.1 [-0.4, +0.6] |
+| Pick changed on one reordering (%) | 10.1 | 10.5 | 10.1 | 10.7 |
+| Lost to reorder (% of first-presentation successes) | 10.4 | 10.4 | 11.2 | 11.2 |
+| Pick changed with margin >= 0.6 (%) | 0.8 | 0.9 | 1.7 | 1.5 |
+| Accuracy, all 8 presentations (%) | 81.6 | 81.4 | 81.0 | 80.9 |
+| Paired change in accuracy, all 8 presentations (pp) |  | -0.2 [-0.4, -0.0] |  | -0.2 [-0.3, +0.0] |
+| Verdict agreement with v1 arm (%) |  | 97.7 |  | 97.9 |
 
 90% percentile intervals from a cluster bootstrap over items (10,000 resamples, seed 20261009).
 
-Correction (2026-12-16): the paired change in accuracy was first reported as -4.3 [-5.0, -3.6] (1.14) and -4.2 [-4.9, -3.5] (1.13). Those values cannot be reproduced from the receipts; they match the difference of the rounded slot rates. Recomputed per item over all 8 presentations (official minus v1, same 1,814 items), they are -4.5 [-5.2, -3.7] and -4.4 [-5.2, -3.7] (`scripts/official_prompt_paired.py`, which also prints the first-presentation definition: -4.7 and -4.6).
+Computed with `scripts/official_prompt_table.py` (full table) and `scripts/official_prompt_paired.py` (paired accuracy, also for the first-presentation definition: -0.3 [-0.9, +0.2] and -0.2 [-0.7, +0.3]). Both compare the same 1,814 items in both arms.
 
 ## Reading
 
 - The sentence does not change the position pattern or the item-level order sensitivity of either Jev version. Under the frozen verdict rule both official-prompt arms are order-blind.
-- It lowers accuracy by about 4 pp on the same items, in both versions, with the two arms agreeing on about 93% of individual verdicts.
+- It does not change accuracy materially either: -0.2 pp on the same items in both versions, with the two arms agreeing on about 98% of individual verdicts.
 
 ## Limits
 

@@ -51,7 +51,7 @@ def load_requests(root):
     with open(os.path.join(root, "frozen/v1/requests.jsonl")) as f:
         for line in f:
             r = json.loads(line)
-            if r["format"] == "choice" and r["arm"] == "haystack" and r["kind"] in ("standard", "ref"):
+            if r["format"] == "choice" and r["arm"] == "haystack" and r["kind"] in ("standard", "ref") and not r.get("planted"):
                 req[r["id"]] = r
     return req
 

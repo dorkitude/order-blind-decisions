@@ -25,21 +25,21 @@ The preregistered endpoints compare slot 1 and slot 4 with the pooled middle (sl
 
 | Model | Items | Correct chosen, slot 1 · 2 · 3 · 4 | 1 − 2 | 1 − 3 | 1 − 4 | 2 − 3 | 2 − 4 | 3 − 4 |
 |---|---:|---|---|---|---|---|---|---|
-| Jev 1.13 | 1,814 | 81.0 · 83.5 · 78.0 · 81.1% | -2.5 [-3.7, -1.4] | +3.0 [+1.7, +4.2] | -0.1 [-1.4, +1.2] | **+5.5 [+4.3, +6.6]** | +2.4 [+1.3, +3.5] | -3.1 [-4.1, -2.0] |
-| Jev 1.14 | 1,814 | 80.5 · 83.3 · 80.6 · 81.6% | -2.8 [-3.8, -1.7] | -0.1 [-1.3, +1.1] | -1.1 [-2.3, +0.2] | +2.7 [+1.7, +3.7] | +1.7 [+0.7, +2.8] | -1.0 [-2.1, +0.1] |
-| OpenAI Decisions | 1,814 | 83.1 · 75.8 · 78.8 · 75.9% | **+7.3 [+5.8, +8.9]** | +4.3 [+2.8, +5.9] | **+7.2 [+5.5, +8.9]** | -3.0 [-4.5, -1.5] | -0.1 [-1.6, +1.4] | +2.9 [+1.5, +4.2] |
-| Clef-flash | 1,814 | 60.6 · 65.0 · 60.2 · 64.9% | -4.4 [-6.0, -2.8] | +0.4 [-1.2, +1.9] | -4.3 [-5.9, -2.6] | **+4.8 [+3.3, +6.2]** | +0.1 [-1.2, +1.4] | **-4.6 [-6.0, -3.3]** |
-| Microsoft-Decision-1 | 1,814 | 72.1 · 74.0 · 67.9 · 66.3% | -1.9 [-3.3, -0.6] | +4.2 [+2.8, +5.7] | **+5.8 [+4.2, +7.4]** | **+6.2 [+4.8, +7.6]** | **+7.7 [+6.3, +9.1]** | +1.5 [+0.3, +2.8] |
-| SubQ Snap | 1,814 | 83.9 · 77.1 · 76.5 · 77.1% | **+6.8 [+5.6, +7.9]** | **+7.4 [+6.3, +8.6]** | **+6.8 [+5.6, +8.0]** | +0.6 [-0.5, +1.8] | +0.0 [-1.0, +1.0] | -0.6 [-1.7, +0.5] |
-| Rune | 1,814 | 74.1 · 70.4 · 67.9 · 67.1% | +3.6 [+2.3, +5.0] | **+6.1 [+4.8, +7.5]** | **+7.0 [+5.5, +8.4]** | +2.5 [+1.2, +3.9] | +3.3 [+2.0, +4.7] | +0.8 [-0.4, +2.0] |
+| Jev 1.13 | 1,814 | 81.1 · 83.7 · 78.2 · 81.1% | -2.5 [-3.6, -1.4] | +3.0 [+1.7, +4.2] | +0.1 [-1.2, +1.4] | **+5.5 [+4.3, +6.7]** | +2.6 [+1.5, +3.7] | -2.9 [-3.9, -1.8] |
+| Jev 1.14 | 1,814 | 80.5 · 83.5 · 80.8 · 81.6% | -3.0 [-4.1, -2.0] | -0.3 [-1.5, +0.9] | -1.1 [-2.4, +0.1] | +2.7 [+1.7, +3.7] | +1.9 [+0.9, +2.9] | -0.8 [-1.9, +0.2] |
+| OpenAI Decisions | 1,814 | 83.4 · 75.9 · 78.8 · 75.8% | **+7.6 [+6.1, +9.1]** | **+4.6 [+3.1, +6.1]** | **+7.6 [+6.0, +9.3]** | -3.0 [-4.5, -1.4] | +0.1 [-1.4, +1.5] | +3.0 [+1.7, +4.4] |
+| Clef-flash | 1,814 | 60.8 · 65.3 · 60.7 · 64.9% | -4.4 [-6.0, -2.9] | +0.1 [-1.4, +1.6] | -4.1 [-5.7, -2.5] | **+4.6 [+3.2, +6.0]** | +0.4 [-0.9, +1.7] | -4.2 [-5.5, -2.9] |
+| Microsoft-Decision-1 | 1,814 | 72.2 · 74.4 · 68.1 · 66.7% | -2.2 [-3.5, -0.9] | +4.2 [+2.7, +5.6] | **+5.5 [+3.9, +7.0]** | **+6.3 [+5.0, +7.7]** | **+7.7 [+6.3, +9.0]** | +1.3 [+0.1, +2.5] |
+| SubQ Snap | 1,814 | 84.0 · 77.3 · 76.6 · 77.4% | **+6.7 [+5.6, +7.8]** | **+7.4 [+6.2, +8.6]** | **+6.6 [+5.3, +7.7]** | +0.7 [-0.4, +1.9] | -0.1 [-1.2, +0.9] | -0.8 [-1.9, +0.2] |
+| Rune | 1,814 | 74.1 · 70.5 · 68.0 · 67.1% | +3.5 [+2.2, +4.9] | **+6.1 [+4.7, +7.4]** | **+6.9 [+5.5, +8.4]** | +2.6 [+1.2, +3.9] | +3.4 [+2.0, +4.7] | +0.8 [-0.4, +2.0] |
 
-Values are percentage points, slot *i* minus slot *j*, with 90% intervals in brackets. The slot shares differ from the main report's slot table by at most 0.2 pp, from receipt handling.
+Values are percentage points, slot *i* minus slot *j*, with 90% intervals in brackets. The slot shares match the main report's slot table.
 
 ## Reading
 
-- **Jev 1.13.** The slot-1 and slot-4 contrasts against the pooled middle are near zero, as the main report states. Between the middle slots, however, slot 2 is chosen correctly 5.5 pp more often than slot 3 [+4.3, +6.6], and slot 2 exceeds every other slot. The curve is a zigzag (2 and 4 above 1 and 3), not a flat line.
+- **Jev 1.13.** The slot-1 and slot-4 contrasts against the pooled middle are near zero, as the main report states. Between the middle slots, however, slot 2 is chosen correctly 5.5 pp more often than slot 3 [+4.3, +6.7], and slot 2 exceeds every other slot. The curve is a zigzag (2 and 4 above 1 and 3), not a flat line.
 - **Jev 1.14.** The same contrast is about half as large, +2.7 pp [+1.7, +3.7], and the other pairwise differences are within ±3 pp. The curve is close to flat.
-- **Clef-flash** shows the same zigzag as Jev 1.13: slots 2 and 4 above 1 and 3, with 2 − 3 at +4.8 pp and 3 − 4 at −4.6 pp.
+- **Clef-flash** shows the same zigzag as Jev 1.13: slots 2 and 4 above 1 and 3, with 2 − 3 at +4.6 pp and 3 − 4 at −4.2 pp.
 - **OpenAI Decisions and SubQ Snap** are raised at slot 1 only; their three slot-1 contrasts are all positive and the remaining contrasts are small. This is the pattern the preregistered primacy endpoint is built to detect.
 - **Rune and Microsoft-Decision-1** decline across slots. Rune's decline is roughly monotone (slot 1 highest, slot 4 lowest). Microsoft-Decision-1's first two slots sit together above the last two.
 
